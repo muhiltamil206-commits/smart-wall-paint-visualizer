@@ -110,7 +110,7 @@ export const ROOM_PRESETS: RoomPreset[] = [
     id: 'preset-living',
     name: 'Modern Contemporary Living',
     category: 'Living Room',
-    imageUrl: '/src/assets/images/room_living_modern_1792047952890.jpg',
+    imageUrl: '/images/room_living_modern_1792047952890.jpg',
     description: 'Generous blank feature drywall with warm oak flooring and soft window illumination.',
     defaultMaskPoints: [
       { x: 0.15, y: 0.12 },
@@ -129,7 +129,7 @@ export const ROOM_PRESETS: RoomPreset[] = [
     id: 'preset-bedroom',
     name: 'Minimalist Master Suite',
     category: 'Bedroom',
-    imageUrl: '/src/assets/images/room_bedroom_minimal_1792047953302.jpg',
+    imageUrl: '/images/room_bedroom_minimal_1792047953302.jpg',
     description: 'Architectural plaster accent partition behind low-profile wooden bed.',
     defaultMaskPoints: [
       { x: 0.03, y: 0.03 },
@@ -142,7 +142,7 @@ export const ROOM_PRESETS: RoomPreset[] = [
     id: 'preset-kitchen',
     name: 'Nordic Dining & Kitchen',
     category: 'Kitchen',
-    imageUrl: '/src/assets/images/room_kitchen_chic_1792047954742.jpg',
+    imageUrl: '/images/room_kitchen_chic_1792047954742.jpg',
     description: 'Clean high ceiling perimeter walls framing marble and natural ash cabinetry.',
     defaultMaskPoints: [
       { x: 0.38, y: 0.02 },
@@ -155,7 +155,7 @@ export const ROOM_PRESETS: RoomPreset[] = [
     id: 'preset-studio',
     name: 'Japandi Studio Loft',
     category: 'Studio',
-    imageUrl: '/src/assets/images/room_studio_loft_1792047955179.jpg',
+    imageUrl: '/images/room_studio_loft_1792047955179.jpg',
     description: 'Double-height gallery wall bathed in serene diffused daylight.',
     defaultMaskPoints: [
       { x: 0.33, y: 0.04 },

@@ -117,7 +117,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           <div className="lg:col-span-6 relative">
             <div className="relative rounded-2xl overflow-hidden border border-stone-800 bg-stone-900 shadow-2xl group">
               <img
-                src="/src/assets/images/hero_luxury_interior_1792047951906.jpg"
+                src="/images/hero_luxury_interior_1792047951906.jpg"
                 alt="Luxury Modern Interior Preview"
                 className="w-full h-[420px] object-cover transition-transform duration-700 group-hover:scale-102"
                 referrerPolicy="no-referrer"

@@ -12,7 +12,7 @@ const GALLERY_CONCEPTS = [
     id: 'concept-1',
     title: 'Scandinavian Earth & Oak',
     roomName: 'Nordic Sunlit Living Room',
-    imageUrl: '/src/assets/images/room_living_modern_1792047952890.jpg',
+    imageUrl: '/images/room_living_modern_1792047952890.jpg',
     category: 'Contemporary Minimal',
     colorHex: '#8D9B87', // Eucalyptus Sage
     colorName: 'Eucalyptus Sage',
@@ -25,7 +25,7 @@ const GALLERY_CONCEPTS = [
     id: 'concept-2',
     title: 'Wabi-Sabi Plaster Sanctuary',
     roomName: 'Minimalist Master Suite',
-    imageUrl: '/src/assets/images/room_bedroom_minimal_1792047953302.jpg',
+    imageUrl: '/images/room_bedroom_minimal_1792047953302.jpg',
     category: 'Serene Bedroom',
     colorHex: '#CDBCA8', // Travertine Dune
     colorName: 'Travertine Dune',
@@ -38,7 +38,7 @@ const GALLERY_CONCEPTS = [
     id: 'concept-3',
     title: 'Modernist Culinary Gallery',
     roomName: 'Nordic Dining & Kitchen',
-    imageUrl: '/src/assets/images/room_kitchen_chic_1792047954742.jpg',
+    imageUrl: '/images/room_kitchen_chic_1792047954742.jpg',
     category: 'Architectural Kitchen',
     colorHex: '#F7F6F2', // Alabaster Studio
     colorName: 'Alabaster Studio',
@@ -51,7 +51,7 @@ const GALLERY_CONCEPTS = [
     id: 'concept-4',
     title: 'Japandi Vertical Height',
     roomName: 'Japandi Studio Loft',
-    imageUrl: '/src/assets/images/room_studio_loft_1792047955179.jpg',
+    imageUrl: '/images/room_studio_loft_1792047955179.jpg',
     category: 'Urban Loft',
     colorHex: '#3D5A6C', // Nordic Fjord
     colorName: 'Nordic Fjord',

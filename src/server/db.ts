@@ -696,7 +696,7 @@ class DatabaseStore {
       id: 'user-admin',
       name: 'Eleanor Vance (Architect)',
       email: 'admin@smartpaint.com',
-      passwordHash: 'e6c279f622c7f3114e927da8109926e73de40b375ac2eec613b5b7d442d4efda', // admin123
+      passwordHash: 'ed686ea0b3691c83628384d4c8c27225df90ad83eca1fcf8444950d6a94fe65f', // admin123
       role: 'admin',
       favoriteColors: ['col-wn-01', 'col-ml-01', 'col-gr-01'],
       createdAt: '2026-01-10T08:00:00.000Z',
@@ -707,7 +707,7 @@ class DatabaseStore {
       id: 'user-demo',
       name: 'Julian Mercer',
       email: 'demo@smartpaint.com',
-      passwordHash: 'ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f', // password123
+      passwordHash: 'c469edb3ad389b9f3c4c7282668578d3804f0f59d733c2f4995982b164f2f7c3', // password123
       role: 'user',
       favoriteColors: ['col-wn-01', 'col-et-01', 'col-bl-02'],
       createdAt: '2026-02-01T10:00:00.000Z',
@@ -725,8 +725,8 @@ class DatabaseStore {
       userId: 'user-demo',
       projectName: 'Nordic Sunlit Living Room',
       roomType: 'Living Room',
-      originalImageUrl: '/src/assets/images/room_living_modern_1792047952890.jpg',
-      previewImageUrl: '/src/assets/images/room_living_modern_1792047952890.jpg',
+      originalImageUrl: '/images/room_living_modern_1792047952890.jpg',
+      previewImageUrl: '/images/room_living_modern_1792047952890.jpg',
       wallSelections: [
         {
           id: 'wall-1',
@@ -759,8 +759,8 @@ class DatabaseStore {
       userId: 'user-demo',
       projectName: 'Minimalist Wabi-Sabi Suite',
       roomType: 'Bedroom',
-      originalImageUrl: '/src/assets/images/room_bedroom_minimal_1792047953302.jpg',
-      previewImageUrl: '/src/assets/images/room_bedroom_minimal_1792047953302.jpg',
+      originalImageUrl: '/images/room_bedroom_minimal_1792047953302.jpg',
+      previewImageUrl: '/images/room_bedroom_minimal_1792047953302.jpg',
       wallSelections: [
         {
           id: 'wall-2',
