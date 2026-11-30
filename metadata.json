@@ -1,0 +1,6 @@
+{
+  "name": "Smart Wall Paint Visualizer",
+  "description": "Premium 3D virtual interior wall paint visualizer, real room photo editor, custom wall selection, realistic lighting blend, and architectural 3D room studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
